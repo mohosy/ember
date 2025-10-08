@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ember</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header>
+      <p class="eyebrow">One-word Project: Ember</p>
+      <h1>Ember</h1>
+      <p>Paint flame trails and tune cooling, wind, and spawn intensity.</p>
+    </header>
+
+    <section class="controls">
+      <label>Cooling <input id="cooling" type="range" min="0.90" max="0.995" step="0.001" value="0.968" /></label>
+      <label>Wind <input id="wind" type="range" min="-2" max="2" step="0.1" value="0.4" /></label>
+      <label>Spawn <input id="spawn" type="range" min="2" max="28" step="1" value="10" /></label>
+      <button id="auto">Auto: Off</button>
+      <button id="clear">Clear</button>
+    </section>
+
+    <canvas id="scene" width="1200" height="700" aria-label="ember canvas"></canvas>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
